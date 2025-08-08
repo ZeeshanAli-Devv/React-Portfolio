@@ -1,0 +1,115 @@
+#contact {
+  padding: 80px 20px;
+  background-color: #f5f5f5;
+}
+
+#contact > div > h1 {
+  font-family: babapro font;
+  background: linear-gradient(to right, dodgerblue, rgb(132, 0, 255));
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#contact-box {
+  margin-top: 40px;
+  display: flex;
+  gap: 60px;
+  padding: 40px 80px;
+  border-radius: 12px;
+  justify-content: center;
+}
+
+#contact-field, #detail-field {
+  width: 100%;
+  border-radius: 10px;
+}
+
+#contact-field h2{
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: dodgerblue;
+}
+
+#contact-field form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.input-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.input-row input {
+  flex: 1;
+  min-width: 140px;
+  outline: dodgerblue;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  width: 100%;
+  outline: dodgerblue;
+}
+
+textarea {
+  resize: none;
+}
+
+button {
+  align-self: flex-start;
+  padding: 12px 20px;
+  border-radius: 30px;
+  background: dodgerblue;
+  color: white;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: transparent;
+  border: 2px solid dodgerblue;
+  color: dodgerblue;
+}
+
+#detail-field{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#detail-field > h2{ 
+    color: dodgerblue;
+}
+
+.contact-detail{
+    background-color: #FBFCFD;
+    border: 1px solid #dcdcdc;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 30px 20px;
+    border-radius: 10px;
+}
+
+#info{
+    display: flex;
+    gap: 6px;
+    flex-direction: column;
+}
+
+.icon{
+    background-color: #E5F1FE;
+    padding: 10px;
+    color: dodgerblue;
+    border-radius: 4px;
+    border: 1px solid #cfe3f8;
+}

@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+#logo{
+    font-family: babapro font;
+    background: linear-gradient(to right, dodgerblue, rgb(132, 0, 255));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav{
+    position: relative;
+    z-index: 111;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    box-shadow: 0px 0px 10px 0px #ccc;
+}
+
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 14px;
+}
+
+ul li a{
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    gap: 4px;
+    color: rgb(42, 42, 42);
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+ul li a:hover,
+ul li a.active {
+  background-color: #EFF6FF;
+  color: #2563EB;
+}
